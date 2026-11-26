@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nhà An — Ngân sách theo kỳ lương</title>
+<meta name="description" content="Ngân sách gia đình chạy theo kỳ lương 25/11 → 24/12: tiền/ngày được tiêu an toàn, địa hình tiền mặt, lịch hóa đơn kéo-thả và giả định tiết kiệm tới Tết.">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#/dashboard">
+    <span class="brand-mark">₫</span>
+    <span class="brand-text"><b>Nhà An</b><small>Ngân sách theo kỳ lương</small></span>
+  </a>
+  <nav class="nav" aria-label="Điều hướng chính">
+    <a href="#/dashboard">Tổng quan</a>
+    <a href="#/bills">Hóa đơn</a>
+    <a href="#/spend">Sổ chi</a>
+    <a href="#/whatif">Giả định</a>
+  </nav>
+  <span class="cycle-badge">Kỳ 25/11 → 24/12 · hôm nay 26/11</span>
+</header>
+
+<main id="page" class="page" aria-live="polite"></main>
+
+<aside id="receipt-drawer" class="drawer" aria-hidden="true" aria-label="Hỏi con số">
+  <div class="drawer-head">
+    <b>Hỏi con số</b>
+    <button class="step" data-close-receipt aria-label="Đóng">✕</button>
+  </div>
+  <div class="receipt-body"></div>
+</aside>
+
+<footer class="foot">
+  <p><b>Nhà An — 4 người, TP.HCM.</b> Số liệu là ví dụ của hộ mẫu — thay bằng số
+  nhà bạn ở trang Hóa đơn và Sổ chi. Mọi số trên site đều tính từ dữ liệu hộ
+  mẫu; bấm vào bất kỳ con số nào để xem nguồn và cách tính.</p>
+  <p class="muted small">Chạy hoàn toàn ngoại tuyến: không tải gì từ mạng, dữ liệu
+  bạn nhập chỉ lưu trong trình duyệt của bạn. Kỳ lương ví dụ 25/11 → 24/12/2026;
+  Tết Đinh Mùi mùng 1 là 06/02/2027.</p>
+</footer>
+
+<script type="module" src="./main.js"></script>
+</body>
+</html>
